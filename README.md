@@ -111,9 +111,9 @@ Quick Initiative does not use the network, has no accounts, collects nothing and
 
 ## Install
 
-From Obsidian: Settings → Community plugins → Browse → search "Quick Initiative".
+From Obsidian: open Settings → Community plugins. A new vault starts in Restricted mode, with no Browse button: press **Exit Restricted mode** (not **Turn on and reload**, which turns Restricted mode back on). Then press **Browse**, search "Quick Initiative", press **Install**, then **Enable**.
 
-By hand: copy `main.js`, `manifest.json` and `styles.css` from the latest release into `<your vault>/.obsidian/plugins/quick-initiative/`, then enable it under Community plugins.
+By hand: download `main.js`, `manifest.json` and `styles.css` from [the latest release](https://github.com/WickedCreativeSystems/quick-initiative/releases/latest) into `<your vault>/.obsidian/plugins/quick-initiative/`. Make the `plugins` and `quick-initiative` folders if they aren't there. `.obsidian` is a hidden folder, so turn on hidden files in your file manager to see it. Then open Settings → Community plugins, press **Exit Restricted mode** if it shows, press the reload button (the circular-arrow icon) next to Installed plugins, and switch Quick Initiative on.
 
 ## Also from this maker
 
@@ -124,6 +124,8 @@ By hand: copy `main.js`, `manifest.json` and `styles.css` from the latest releas
 - [Tabletop Clocks](https://github.com/walkertbrown/tabletop-clocks): segmented clocks for danger, plans and factions, ticked with a click and kept as text in the note.
 
 ## Source
+
+https://github.com/walkertbrown/quick-initiative
 
 ## On your players' phones
 
@@ -138,8 +140,6 @@ Quick Initiative shows one static ad, inside its own tracker: the **Players** bu
 ## Playing alone
 
 [Solo Oracle](https://github.com/walkertbrown/solo-oracle), from the same maker, is for games with no GM: ask it yes or no, frame scenes, keep threads and people, and roll on your own tables, with every answer written into the note. It's free.
-
-https://github.com/walkertbrown/quick-initiative
 
 ## Build
 
