@@ -19,7 +19,7 @@ Borin player hp 44 ac 18
 ```
 ````
 
-Switch to reading view (or live preview) and the block becomes a tracker. Press **Roll initiative**: creatures roll d20 plus their modifier, players keep the number you gave them, and everyone is sorted. **Next** moves the turn and counts rounds.
+Switch to reading view (or live preview) and the block becomes a tracker. Press **Roll initiative**: creatures roll d20 plus their modifier, players keep the number you gave them (a player with no `init`, like Borin here, rolls a plain d20), and everyone is sorted. **Next** moves the turn and counts rounds.
 
 The command **Insert initiative block** drops a starter block at the cursor.
 
@@ -65,7 +65,7 @@ HP comes from `hp`, AC from `ac`, and the initiative modifier from Dex (the seco
 | --- | --- |
 | Damage or heal | click the HP box, type an amount, press Damage (or Enter) or Heal |
 | Set a player's roll | click the initiative circle |
-| Add a condition | hover a row and click **+ condition**; click a condition to remove it |
+| Add a condition | hover a row, click **+ condition** and type it (`prone, poisoned` adds two); click a condition to remove it |
 | Add mid-fight | type in the add box: `2x [[Goblin]]`, `Cleric player init 14 hp 22`, `Wolf hp 11 ac 13 init +2` |
 | Open a creature's note | click its name |
 | Remove someone | the × on the row |
